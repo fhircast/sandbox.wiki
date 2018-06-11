@@ -20,4 +20,4 @@ You will download and run the [FHIRcast sandbox](https://github.com/fhircast/san
 
 
 
-Next Step: [Run the sandbox](https://github.com/fhircast/sandbox/wiki/Run-the-Sandbox)
+Next Step: [Run the sandbox](https://github.com/fhircast/sandbox/wiki/1.-Run-the-Sandbox)
