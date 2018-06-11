@@ -25,4 +25,4 @@ The FHIRcast sandbox management console is now running at [http://localhost:5000
 
 Now, let's work on a client to create a subscription.
 
-Next Step: (2. Run a client](https://github.com/fhircast/sandbox/wiki/2.-Run-a-client)
+Next Step: [Run a client](https://github.com/fhircast/sandbox/wiki/2.-Run-a-client)
