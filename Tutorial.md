@@ -18,4 +18,6 @@ You will download and run the [FHIRcast sandbox](https://github.com/fhircast/san
 * The [sandbox](https://github.com/fhircast/sandbox) is a .Net Core application. First, install the [.NET Core SDK](http://dot.net/).
 * The [provided FHIRcast client](http://bit.ly/fhircast-py) is a standalone python3 client. Install python3. 
 
-Next Step: [Run the sandbox](https://github.com/fhircast/sandbox/wiki/Tutorial/Run the Sandbox)
+
+
+Next Step: [Run the sandbox](https://github.com/fhircast/sandbox/wiki/Run-the-Sandbox)
