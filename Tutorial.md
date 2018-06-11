@@ -15,9 +15,16 @@ As part of this tutorial, you will subscribe to user's session, receive notifica
 You will download and run the [FHIRcast sandbox](https://github.com/fhircast/sandbox). The sandbox acts as a mock EHR. It simulates a user's workflow events (such as opening a patient's chart). Simularly, this [simple python gist](http://bit.ly/fhircast-py) can be used as a FHIRcast subscriber.
 
 ### Setup
-* The [sandbox](https://github.com/fhircast/sandbox) is a .Net Core application. First, install the [.NET Core SDK](http://dot.net/).
-* The [provided FHIRcast client](http://bit.ly/fhircast-py) is a standalone python3 client. Install python3. 
+#### The following are required to work with the FHIRcast sandbox
+* [Git](https://git-scm.com/downloads) installed on your machine
+* A [Github](https://github.com/) account created
+* [.NET Core SDK](http://dot.net/) installed on your machine
+  * The [sandbox](https://github.com/fhircast/sandbox) is a .Net Core application. 
+  * To make sure it's ready to use, open your command prompt or terminal console and type the command ```dotnet --version``` which should respond with the .Net Core version installed on the machine
 
-
+#### The following are required to work with the FHIRcast python gist client
+* python3 (minimum python 3) installed on machine
+  * The [provided FHIRcast client](http://bit.ly/fhircast-py) is a standalone python3 client. 
+  * To make sure it's ready to use, open your command prompt or terminal console and type the command ```python --version``` which should respond with the python version installed on the machine.
 
 Next Step: [Run the sandbox](https://github.com/fhircast/sandbox/wiki/1.-Run-the-Sandbox)
