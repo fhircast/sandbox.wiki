@@ -10,9 +10,9 @@ After completing this tutorial, you should be able to:
 * Cancel your subscription. 
 
 ## Overview
-As part of this tutorial, you will subscribe to user's session, receive notifications when events occur in that session's workflow and finally unsubsribe from the session.
+As part of this tutorial, you will subscribe to user's session, receive notifications when events occur in that session's workflow and finally unsubscribe from the session.
 
-You will download and run the [FHIRcast sandbox](https://github.com/fhircast/sandbox). The sandbox acts as a mock EHR. It simulates a user's workflow events (such as opening a patient's chart). Simularly, this [simple python gist](http://bit.ly/fhircast-py) can be used as a FHIRcast subscriber.
+You will download and run the [FHIRcast sandbox](https://github.com/fhircast/sandbox). The sandbox acts as a mock EHR. It simulates a user's workflow events (such as opening a patient's chart). Similarly, this [simple python gist](http://bit.ly/fhircast-py) can be used as a FHIRcast subscriber.
 
 ### Setup
 #### The following are required to work with the FHIRcast sandbox
