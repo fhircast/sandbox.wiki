@@ -18,7 +18,7 @@ You will download and run the [FHIRcast reference implementation](https://github
 #### The following are required to work with the FHIRcast reference implementation
 * [Git](https://git-scm.com/downloads) installed on your machine
 * A [Github](https://github.com/) account created
-* [.NET Core SDK](http://dot.net/) installed on your machine
+* [.NET Core SDK](http://dot.net/) installed on your machine. If installing the SDK, choose the version that is compatible with Visual Studio 2017 (currently version 2.2.107).
   * The [reference implementation](https://github.com/fhircast/sandbox) is a .Net Core application. 
   * To make sure it's ready to use, open your command prompt or terminal console and type the command ```dotnet --version``` which should respond with the .Net Core version installed on the machine
 
