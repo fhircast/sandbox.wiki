@@ -1,6 +1,6 @@
 FHIRcast is a specification that enables the synchronization of healthcare applications in real time in order to show the same clinical content to a common user. See more at http://fhircast.org/.
 
-This tutorial will help walk you synchronizing your app with an EHR using the downloadable FHIRcast sandbox. 
+This tutorial will help walk you synchronizing your app with an EHR using the downloadable FHIRcast reference implementation. 
 
 After completing this tutorial, you should be able to:
 
@@ -12,7 +12,7 @@ After completing this tutorial, you should be able to:
 ## Overview
 As part of this tutorial, you will subscribe to user's session, receive notifications when events occur in that session's workflow and finally unsubscribe from the session.
 
-You will download and run the [FHIRcast sandbox](https://github.com/fhircast/sandbox). The sandbox acts as a mock EHR. It simulates a user's workflow events (such as opening a patient's chart). Similarly, this [simple python gist](http://bit.ly/fhircast-py) can be used as a FHIRcast subscriber.
+You will download and run the [FHIRcast reference implementation](https://github.com/fhircast/sandbox). This reference implementation acts as a mock EHR. It simulates a user's workflow events (such as opening a patient's chart). Similarly, this [simple python gist](http://bit.ly/fhircast-py) can be used as a FHIRcast subscriber.
 
 ### Setup
 #### The following are required to work with the FHIRcast reference implementation
